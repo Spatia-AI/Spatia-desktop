@@ -1,0 +1,8 @@
+# Spatia-desktop
+
+*.a
+*.exe
+*.o
+lib
+obj
+tmp
