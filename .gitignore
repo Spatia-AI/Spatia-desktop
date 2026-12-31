@@ -1,0 +1,12 @@
+# Spatia-desktop
+
+*.a
+*.exe
+*.o
+lib
+obj
+tmp
+
+# The programs of example/ on Linux and macOS
+example/chat
+example/hello
